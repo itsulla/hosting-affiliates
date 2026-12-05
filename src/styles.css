@@ -541,7 +541,7 @@ pre:focus-visible {
 
 .standards-shell {
   display: grid;
-  grid-template-columns: 0.8fr 1.25fr 1.25fr;
+  grid-template-columns: 0.8fr 1.25fr;
   gap: 0;
 }
 
@@ -1047,7 +1047,7 @@ code {
   }
 
   .standards-shell {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
   }
 
   .standard-cell:first-child {
